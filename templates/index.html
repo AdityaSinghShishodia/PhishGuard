@@ -167,15 +167,15 @@
           <div class="pg-stats-card">
             <div class="row text-center g-0">
               <div class="col-4 pg-stat border-end border-secondary">
-                <div class="pg-stat-number">96.8%</div>
+                <div class="pg-stat-number">90%</div>
                 <div class="pg-stat-label">Model Accuracy</div>
               </div>
               <div class="col-4 pg-stat border-end border-secondary">
-                <div class="pg-stat-number">549K</div>
+                <div class="pg-stat-number">406K</div>
                 <div class="pg-stat-label">URLs Trained On</div>
               </div>
               <div class="col-4 pg-stat">
-                <div class="pg-stat-number">28</div>
+                <div class="pg-stat-number">32</div>
                 <div class="pg-stat-label">Features Analysed</div>
               </div>
             </div>
@@ -204,7 +204,7 @@
           <div class="pg-feature-card h-100 text-center p-4">
             <div class="pg-step-icon mb-3"><i class="bi bi-cpu"></i></div>
             <h5 class="fw-semibold mb-2">2. AI Analyses It</h5>
-            <p class="text-muted mb-0">Our model extracts 28 structural features from the URL — no page visit required — and scores them through a trained Random Forest classifier.</p>
+            <p class="text-muted mb-0">Our model extracts 32 structural features from the URL — no page visit required — and scores them through a trained Random Forest classifier.</p>
           </div>
         </div>
         <div class="col-md-4">
@@ -224,12 +224,12 @@
       <div class="row align-items-center g-5">
         <div class="col-lg-6">
           <h2 class="fw-bold mb-4">About the Model</h2>
-          <p class="text-muted mb-4">PhishGuard AI uses a <strong>Random Forest</strong> ensemble classifier trained on over half a million real-world URLs — both phishing and legitimate — sourced from public security datasets.</p>
+          <p class="text-muted mb-4">PhishGuard AI uses a <strong>Random Forest</strong> ensemble classifier trained on over 400,000 real-world URLs — both phishing and legitimate — sourced from public security datasets.</p>
           <ul class="pg-model-points list-unstyled">
             <li><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>URL-only analysis</strong> — no page content is fetched, keeping it fast and private.</li>
-            <li><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>28 hand-crafted features</strong> — length, entropy, special characters, subdomains, TLD reputation, and more.</li>
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>32 hand-crafted features</strong> — length, entropy, special characters, subdomains, TLD reputation, and more.</li>
             <li><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>SHAP explainability</strong> — every prediction includes feature-level reasoning via Shapley values.</li>
-            <li><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>96.8% accuracy</strong> on held-out test data across balanced positive/negative classes.</li>
+            <li><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>90% accuracy</strong> on 101,440 held-out test URLs. It finds 71% of phishing links, and 81% of its phishing warnings are right.</li>
             <li><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Keyword heuristics</strong> — detects phishing bait words like <code>login</code>, <code>verify</code>, <code>secure</code>, <code>paypal</code>.</li>
             <li><i class="bi bi-check-circle-fill text-primary me-2"></i><strong>Shortener detection</strong> — flags bit.ly, tinyurl, and 8 other common URL shorteners automatically.</li>
           </ul>
@@ -315,7 +315,7 @@
               </h3>
               <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
                 <div class="accordion-body text-muted">
-                  No classifier is perfect. Our model reaches ~96.8% accuracy on test data, but novel phishing techniques, clean domains with malicious content, or URLs behind shorteners may evade detection. Always use common sense alongside the result.
+                  No classifier is perfect. Our model reaches about 90% accuracy on test data and misses about 3 in 10 phishing links. Novel phishing techniques, clean domains with malicious content, or URLs behind shorteners may evade detection. Always use common sense alongside the result.
                 </div>
               </div>
             </div>
